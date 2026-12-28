@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Volvo Sensus apps",
+  "apps": [
+    {
+      "id": "0x000000DA",
+      "name": "Volvo Sensus",
+      "version": "3.6.0-vi14",
+      "versionCode": 74,
+      "summary": "Android Auto toan man hinh, Google Maps, Vietmap Live, Gemini va ban do DIM cho Volvo Sensus IHU 3.2.",
+      "author": "Nam Nguyen",
+      "url": "packages/0x000000DA-3.6.0-vi14.zip",
+      "size": 2272066,
+      "sha256": "f74b5c3945552b96477404e8f1817226c2d46cd4516735134d89f0dc663609d3",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
