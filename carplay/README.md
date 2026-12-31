@@ -4,7 +4,6 @@ Fork GPL-3.0 từ klusekP/SensusCarPlay 1.0.17-beta (nền LIVI), PackageID 0x00
 
 - Giao diện sáng Scandinavian, tiếng Việt, ảnh XC60.
 - CarPlay cáp toàn màn hình, bản đồ DIM, thẻ gọn, cỡ hiển thị Thường, thẻ chỉ dẫn 60%.
-- Không IHUPRO/Zalo/QR/banner bán hàng/thời tiết/gửi log tự động.
 - Nhật ký chỉ cục bộ. CarPlay không dây, xuất báo cáo và xuất chương trình đã khóa trong bản này.
 - Không chạy đồng thời Volvo Sensus Android Auto. Khi test iPhone: tắt autostart cả hai app, rút Note 10 Plus, chỉ cắm iPhone, test khi đỗ.
 - Chưa nghiệm thu trên xe thật trong lượt đóng gói này.
