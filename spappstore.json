@@ -15,6 +15,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000E9",
+      "name": "Volvo Sensus CarPlay",
+      "version": "1.0.17-vi1",
+      "versionCode": 57,
+      "summary": "CarPlay cap toan man hinh, ban do DIM, giao dien sang tieng Viet cho Volvo XC60 IHU 3.2. Fork GPL-3.0 tu SensusCarPlay/LIVI.",
+      "author": "Nam Nguyen",
+      "url": "packages/0x000000E9-1.0.17-vi1.zip",
+      "size": 715742,
+      "sha256": "35d2b3af17120ca2be50abc1659f147d4eaaf06592e18562b158267c64a7f822",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
