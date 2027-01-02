@@ -5,13 +5,13 @@
     {
       "id": "0x000000DA",
       "name": "Volvo Sensus",
-      "version": "3.6.0-vi18",
-      "versionCode": 78,
-      "summary": "Android Auto toan man hinh, Google Maps, Vietmap Live, Gemini, ban do DIM zoom 60-170%, HUD kinh lai (mac dinh tat), giao dien sang Scandinavian; vi18 shader overlay gan upstream, kill-switch custom de A/B, log ngat va tu ket noi lai co gioi han.",
+      "version": "3.6.0-vi21",
+      "versionCode": 81,
+      "summary": "Android Auto toan man hinh, menu trai dong bo CarPlay, bong bong Vietmap gioi han+camera de Google Maps, nut Gemini mep phai, am thanh PCM 48kHz sach, ducking muot, DIM zoom, HUD mac dinh tat.",
       "author": "Nam Nguyen",
-      "url": "packages/0x000000DA-3.6.0-vi18.zip",
-      "size": 2296406,
-      "sha256": "ac771ed1bc48a08fff7e519590a492160ddca0d2259b5d9b95d9998c55cd5a9f",
+      "url": "packages/0x000000DA-3.6.0-vi21.zip",
+      "size": 2297283,
+      "sha256": "ca8b5c3602512503d38906241476b01fec589f66b84e5b2e3da9ff26c1d95517",
       "ihu": [
         "3.2"
       ]
@@ -19,13 +19,13 @@
     {
       "id": "0x000000E9",
       "name": "Volvo Sensus CarPlay",
-      "version": "1.0.17-vi1",
-      "versionCode": 57,
-      "summary": "CarPlay cap toan man hinh, ban do DIM, giao dien sang tieng Viet cho Volvo XC60 IHU 3.2. Fork GPL-3.0 tu SensusCarPlay/LIVI.",
+      "version": "1.0.17-vi2",
+      "versionCode": 58,
+      "summary": "CarPlay cap toan man hinh, menu trai dong bo Volvo Sensus, the trang thai iPhone, mot nut chinh, giao dien sang tieng Viet + toi tuy chon, ban do DIM, khoa wireless/export. Fork GPL-3.0 tu SensusCarPlay/LIVI.",
       "author": "Nam Nguyen",
-      "url": "packages/0x000000E9-1.0.17-vi1.zip",
-      "size": 715742,
-      "sha256": "35d2b3af17120ca2be50abc1659f147d4eaaf06592e18562b158267c64a7f822",
+      "url": "packages/0x000000E9-1.0.17-vi2.zip",
+      "size": 716227,
+      "sha256": "eaeae6a68f1a9c0fe398432dd0b4bcd3d646e7a057b218e5295cac0dc29d3664",
       "ihu": [
         "3.2"
       ]
