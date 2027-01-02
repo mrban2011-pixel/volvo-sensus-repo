@@ -9,7 +9,7 @@ Sensus IHU 3.2, with Google Maps navigation, Vietmap Live warning
 integration, Gemini button, driver-display map/music, HUD turn-by-turn
 (off by default) and remote-access client.
 
-Current release: **3.6.0-vi18**, versionCode **78**, based on Android Auto+
+Current release: **3.6.0-vi21**, versionCode **81**, plus Volvo Sensus CarPlay **1.0.17-vi2**, versionCode **58**, based on Android Auto+
 3.6.0 with the experimental HUD guidance from Android Auto+ beta 3.8.0
 separated onto the stable base. HUD is off by default and has not yet been
 verified in a real car. All pages use one Scandinavian light theme. The
@@ -31,7 +31,7 @@ package available for rollback. Back up NOR+eMMC before first installation
 and before enabling HUD.
 
 Source corresponding to the binary is published at
-`source/volvo-sensus-3.6.0-vi18-source.zip`. Upstream:
+`source/volvo-sensus-3.6.0-vi21-source.zip and source/volvo-sensus-carplay-1.0.17-vi2-source.zip`. Upstream:
 aaayd/SensusAndroidAutoPlus. License: GPL-3.0.
 
 ## Backup tool
